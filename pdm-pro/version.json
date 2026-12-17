@@ -1,1 +1,6 @@
-.
+{
+  "version": "1.0.1",
+  "url": "https://.../PDM-Pro-1.0.1-windows-x64-portable.zip",
+  "sha256": "64 hex chars (optional)",
+  "notes": "What changed"
+}
