@@ -1,6 +1,6 @@
 {
-  "version": "1.4.3",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.4.3/OSP-Cloud-v1.4.3.apk",
-  "sha256": "27c0396cc8e86b135e4db0db1113c36d0e127171731dff38aca328599ca733a4",
-  "notes": "### Fixed\n- Backup and sharing no longer skip a file whose size is only close to a cloud file of the same name; the size must match exactly.\n- Telegram rate limits (FloodWait) are now waited out and no longer counted as file failures.\n- Version page layout on edge-to-edge screens; release notes no longer show Markdown symbols.\n- Files older than the newest 20,000 messages are now listed.\n- Publishing no longer overwrites an already released version.\n\n### Changed\n- Duplicate finder selects nothing by default; you choose which copies to delete."
+  "version": "1.4.4",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.4.4/OSP-Cloud-v1.4.4.apk",
+  "sha256": "2d4f94ec8eb0c25e9ce50b1e74285873941cf8eccc71856c3ca628aba89c7586",
+  "notes": "### Fixed\n- Fixed the bottom Close button being cut off on the Version page by opening it as a full screen route inside the app Scaffold instead of a Dialog.\n\n### Added\n- Multi-select on the Home page: long-press any thumbnail to select multiple photos/videos, then select all, download to Downloads/OSP Cloud, or delete with confirmation."
 }
