@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/pdm-pro-v1.0.1/PDMPro-1.0.1-windows-x64-portable.zip",
-  "sha256": "3ae5b17379909a51cb182372143c31280e48c7451c6e44390ff86fa2558a7b7a",
-  "notes": "- First PDM Pro release for Windows 10 and 11 (64-bit).\n- New name and logo.\n- Automatic update notification."
+  "version": "1.0.2",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/pdm-pro-v1.0.2/PDMPro-1.0.2-windows-x64-portable.zip",
+  "sha256": "b5400c8ddd3915aa312c01b79992df91169c2fc801063147546684fce007f028",
+  "notes": "- Added Privacy Policy and Terms of Use links to the About window."
 }
