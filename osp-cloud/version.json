@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.4.1/OSP-Cloud-v1.4.1.apk",
-  "sha256": "b1b9e14f9791c560dff7a8231e74c7d7ad11fef2fda1ac72aaee823d1221bfe6",
-  "notes": "### Changed\n- Test release published through GitHub Releases to verify in-app update download and installation."
+  "version": "1.4.2",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.4.2/OSP-Cloud-v1.4.2.apk",
+  "sha256": "c9a6e4c09b57a70f6a22a88fa31f770489c6d568cfcdd043b721d616afab9430",
+  "notes": "### Fixed\n- Fixed layout glitch when checking for updates by replacing the resizing bottom sheet with a full-page Version screen and a smooth, fixed-height checking state.\n- Removed the duplicate Developer option in Settings → About; only the Version page remains.\n- Fixed `.heic` / `.heif` photo thumbnails not showing on the Home page, Files grid, and preview viewer by resolving and requesting locally generated thumbnails when Telegram provides no preview."
 }
