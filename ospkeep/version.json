@@ -1,5 +1,5 @@
 {
-  "version": "1.0.25",
-  "url": "https://ospranto.pro.bd/file/app/osp-keep.apk",
-  "notes": "মোবাইল ভার্সনে ডিজাইন এবং রেসপনসিভনেস উন্নত করা হয়েছে।"
+  "version": "1.0.27",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/ospkeep-v1.0.27/osp-keep.apk",
+  "notes": "সূরার আরবি ফন্টে চৌকো বক্স দেখানোর সমস্যা ঠিক করা হয়েছে (অ্যাপে Amiri Quran ফন্ট যুক্ত), এখন অফলাইনেও সঠিকভাবে দেখা যাবে।"
 }
