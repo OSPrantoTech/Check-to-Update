@@ -1,6 +1,6 @@
 {
-  "version": "1.4.2",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.4.2/OSP-Cloud-v1.4.2.apk",
-  "sha256": "c9a6e4c09b57a70f6a22a88fa31f770489c6d568cfcdd043b721d616afab9430",
-  "notes": "### Fixed\n- Fixed layout glitch when checking for updates by replacing the resizing bottom sheet with a full-page Version screen and a smooth, fixed-height checking state.\n- Removed the duplicate Developer option in Settings → About; only the Version page remains.\n- Fixed `.heic` / `.heif` photo thumbnails not showing on the Home page, Files grid, and preview viewer by resolving and requesting locally generated thumbnails when Telegram provides no preview."
+  "version": "1.4.3",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.4.3/OSP-Cloud-v1.4.3.apk",
+  "sha256": "27c0396cc8e86b135e4db0db1113c36d0e127171731dff38aca328599ca733a4",
+  "notes": "### Fixed\n- Backup and sharing no longer skip a file whose size is only close to a cloud file of the same name; the size must match exactly.\n- Telegram rate limits (FloodWait) are now waited out and no longer counted as file failures.\n- Version page layout on edge-to-edge screens; release notes no longer show Markdown symbols.\n- Files older than the newest 20,000 messages are now listed.\n- Publishing no longer overwrites an already released version.\n\n### Changed\n- Duplicate finder selects nothing by default; you choose which copies to delete."
 }
