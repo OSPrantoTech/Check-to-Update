@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.0/ElectroSim-Lab-1.0.0.apk",
-  "sha256": "d0c34379026d053a1d81f49abb0096ad76a9b1e8b778a3aca88ba8cd715c1180",
-  "notes": "First public release of the offline Android app.\n\n- Works with no internet: circuits, PLC Academy, Fault Find, Wiring Practice, Calculators and the Machine Lab.\n- Neon Lab home screen that fits one phone screen.\n- Back button closes screens and returns to Home.\n- Export and Image open the share sheet to save files."
+  "version": "1.0.1",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.1/ElectroSim-Lab-1.0.1.apk",
+  "sha256": "74530b25869d7d58c436cd72982e8df8bb60a7609960b900f29647c3c09c7da2",
+  "notes": "- The popup toolbar for a selected part is now small and icon-only, so it no longer covers the circuit on phones.\n- Drag the grip on the left of the toolbar to move it anywhere; it stays where you put it. Double tap the grip to put it back above the part."
 }
