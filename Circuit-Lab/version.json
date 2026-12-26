@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.0/ElectroSim-Lab-1.0.0.apk",
+  "sha256": "d0c34379026d053a1d81f49abb0096ad76a9b1e8b778a3aca88ba8cd715c1180",
+  "notes": "First public release of the offline Android app.\n\n- Works with no internet: circuits, PLC Academy, Fault Find, Wiring Practice, Calculators and the Machine Lab.\n- Neon Lab home screen that fits one phone screen.\n- Back button closes screens and returns to Home.\n- Export and Image open the share sheet to save files."
+}
