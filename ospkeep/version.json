@@ -1,5 +1,5 @@
 {
-  "version": "1.0.29",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/ospkeep-v1.0.29/osp-keep.apk",
-  "notes": "নোট ও চেকলিস্ট এডিটরে থিম/গ্র্যাডিয়েন্ট বদলালে টাইটেল, নোট ও আইটেমের ঘর এখন থিমের সঙ্গে মিলে যায় (আগে গাঢ় বক্স দেখাত)। চেকলিস্ট আইটেম মুছার ক্রস বাটন এখন সবসময় স্পষ্ট দেখা যায়।"
+  "version": "1.0.30",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/ospkeep-v1.0.30/osp-keep.apk",
+  "notes": "নতুন: Google Drive ব্যাকআপ — প্রোফাইল/সেটিংসে Google দিয়ে Connect করে ডাটা এনক্রিপ্ট করে নিজের Drive এ ব্যাকআপ ও রিস্টোর করা যায়, চাইলে অটো ব্যাকআপও। (Google সেটআপ সম্পন্ন হলে চালু হবে।)"
 }
