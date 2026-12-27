@@ -1,5 +1,5 @@
 {
-  "version": "1.0.32",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/ospkeep-v1.0.32/osp-keep.apk",
-  "notes": "ছোট আপডেট: Google Drive ব্যাকআপ সেটআপের জন্য বিল্ড প্রস্তুতি। অ্যাপের কাজে কোনো পরিবর্তন নেই।"
+  "version": "1.0.33",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/ospkeep-v1.0.33/osp-keep.apk",
+  "notes": "Google Drive ব্যাকআপ এখন পাসওয়ার্ড ছাড়াই চলে: শুধু Connect করলেই ব্যাকআপ/অটো ব্যাকআপ কাজ করে। চাইলে ঐচ্ছিকভাবে পাসওয়ার্ড সুরক্ষা চালু করা যায়।"
 }
