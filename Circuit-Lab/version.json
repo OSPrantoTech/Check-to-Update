@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.10/ElectroSim-Lab-1.0.10.apk",
-  "sha256": "0ae7220f6f901e4127817a1fff29dd61c0d2dc5a793ae218aa2e37c530c33900",
-  "notes": "## v1.0.10\n\n- **Motor Protection lab**: thermal overload plus phase failure and sequence relay on a DOL starter, with guided fault injection."
+  "version": "1.0.11",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.11/ElectroSim-Lab-1.0.11.apk",
+  "sha256": "85049a58d878e8b508c096d2c7de0dc9dab49d4659682665c662048b6518da3f",
+  "notes": "## v1.0.11\n\n- **Solar PV Lab**: PV array I-V and P-V curves (irradiance, temperature, shading) and an off-grid PV, battery and inverter sizing tool with a 24 h chart."
 }
