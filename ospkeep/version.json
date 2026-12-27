@@ -1,5 +1,5 @@
 {
-  "version": "1.0.35",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/ospkeep-v1.0.35/osp-keep.apk",
-  "notes": "Profile & Settings এখন ক্যাটাগরি অনুযায়ী সাজানো: প্রোফাইল, নিরাপত্তা (PIN/লক/ফিঙ্গারপ্রিন্ট/Autofill), ব্যাকআপ ও ডাটা (Google Drive/JSON/ইম্পোর্ট), বিপজ্জনক অংশ।"
+  "version": "1.0.36",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/ospkeep-v1.0.36/osp-keep.apk",
+  "notes": "Settings এখন ক্যাটাগরি ধরে ভাঁজ করা (নিরাপত্তা / ব্যাকআপ ও ডাটা / বিপজ্জনক অংশ) — চাপলে খুলে সব অপশন দেখা যায়। Google Drive এ Disconnect করে আবার Connect করলেও শেষ ব্যাকআপের সময় ও Drive এ নেওয়া সাইজ (KB/MB) দেখায়।"
 }
