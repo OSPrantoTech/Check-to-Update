@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.6/ElectroSim-Lab-1.0.6.apk",
-  "sha256": "bc7bc12c3f626c9a80ce070fc5b3f60c134549e889886e3f14e3220128c7b9da",
-  "notes": "## v1.0.6\n\n- **Power System Lab**: 11 kV feeder load flow (voltage profile, losses, capacitor bank) and fault levels with breaker rating check."
+  "version": "1.0.7",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.7/ElectroSim-Lab-1.0.7.apk",
+  "sha256": "8632f608b64e7da315c23dfbfdf1227e41a194d570efa21f5cad192484253477",
+  "notes": "## v1.0.7\n\n- Security hardening: the file provider now only exposes the app cache (no external storage), app backup is off.\n- No functional changes."
 }
