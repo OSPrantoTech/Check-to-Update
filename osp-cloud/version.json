@@ -1,6 +1,6 @@
 {
-  "version": "1.8.1",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.8.1/OSP-Cloud-v1.8.1.apk",
-  "sha256": "eec33cc0123fe2efc117d4b045196bdfe7e74b6a62b877baf2e4c4928bbc9e9a",
-  "notes": "### Fixed\n- Folders in the Files tab can be renamed or deleted: tap a folder to see the two buttons."
+  "version": "1.8.2",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.8.2/OSP-Cloud-v1.8.2.apk",
+  "sha256": "fdf12dcd18236d0e1e5ac2890931ec4cda4d4fa82c274d8c6c8aa6a0f192fa1d",
+  "notes": "### Changed\n- Hold a folder in the Files tab for 3 seconds to rename or delete it.\n\n### Fixed\n- Tapping the “new version available” message opens the version page."
 }
