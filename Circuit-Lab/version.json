@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.5/ElectroSim-Lab-1.0.5.apk",
-  "sha256": "c1972587475744d2d173b47891b99a78457fd6a18bdd395851215cb5b32d6fd3",
-  "notes": "## v1.0.5\n\n- **ATS / AMF panel lab**: automatic mains failure with phase relay, generator start, interlocked changeover and delayed return.\n- **3-floor elevator control lab**: call memory, floor sensors, reversing contactors, door timer and emergency stop.\n- **Generator Sync Lab**: synchroscope, paralleling checks, breaker-close inrush, then kW/kvar control on the grid."
+  "version": "1.0.6",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.6/ElectroSim-Lab-1.0.6.apk",
+  "sha256": "bc7bc12c3f626c9a80ce070fc5b3f60c134549e889886e3f14e3220128c7b9da",
+  "notes": "## v1.0.6\n\n- **Power System Lab**: 11 kV feeder load flow (voltage profile, losses, capacitor bank) and fault levels with breaker rating check."
 }
