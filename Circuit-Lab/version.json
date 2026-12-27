@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.8/ElectroSim-Lab-1.0.8.apk",
-  "sha256": "97ba4b80124cbf99a25c9b11bd74ad42670482c93fdc562d4154b713967ae283",
-  "notes": "## v1.0.8\n\n- Settings is now a category menu (Appearance, Workspace, App version and update, Developer, Contact). Tap a category to open it."
+  "version": "1.0.9",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.9/ElectroSim-Lab-1.0.9.apk",
+  "sha256": "a5fc0340e4349c524d5da4890d923218389a416c1174433750ed57bae577545c",
+  "notes": "## v1.0.9\n\n- **Troubleshooting Lab**: 5 new job cards (14 in total). Three on the PLC conveyor (START input, contactor coil return, sensor signal) and two on the ATS/AMF generator changeover panel."
 }
