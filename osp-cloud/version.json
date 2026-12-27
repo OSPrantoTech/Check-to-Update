@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.7.0/OSP-Cloud-v1.7.0.apk",
-  "sha256": "b617c5d6be57797c97ba3ed297bb58b325d645a665cb69c1c67b3142a99d9953",
-  "notes": "### Added\n- Home can group photos and videos by day, month or year.\n- Files → “On phone only”: see photos and videos that are not in the cloud and upload the ones you choose."
+  "version": "1.7.1",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.7.1/OSP-Cloud-v1.7.1.apk",
+  "sha256": "c23197ab33dfc013f501b52d625e56b58d9a53e7506080dc4d9f2a21383eac5c",
+  "notes": "### Fixed\n- Videos without a Telegram preview now get a thumbnail, without downloading the whole video.\n\n### Changed\n- The Day / Month / Year choice for Home moved to Settings → Appearance.\n- Trash moved to the Files tab and shows previews."
 }
