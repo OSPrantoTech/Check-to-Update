@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.7/ElectroSim-Lab-1.0.7.apk",
-  "sha256": "8632f608b64e7da315c23dfbfdf1227e41a194d570efa21f5cad192484253477",
-  "notes": "## v1.0.7\n\n- Security hardening: the file provider now only exposes the app cache (no external storage), app backup is off.\n- No functional changes."
+  "version": "1.0.8",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.8/ElectroSim-Lab-1.0.8.apk",
+  "sha256": "97ba4b80124cbf99a25c9b11bd74ad42670482c93fdc562d4154b713967ae283",
+  "notes": "## v1.0.8\n\n- Settings is now a category menu (Appearance, Workspace, App version and update, Developer, Contact). Tap a category to open it."
 }
