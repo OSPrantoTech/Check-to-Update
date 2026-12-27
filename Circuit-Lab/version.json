@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.9/ElectroSim-Lab-1.0.9.apk",
-  "sha256": "a5fc0340e4349c524d5da4890d923218389a416c1174433750ed57bae577545c",
-  "notes": "## v1.0.9\n\n- **Troubleshooting Lab**: 5 new job cards (14 in total). Three on the PLC conveyor (START input, contactor coil return, sensor signal) and two on the ATS/AMF generator changeover panel."
+  "version": "1.0.10",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.10/ElectroSim-Lab-1.0.10.apk",
+  "sha256": "0ae7220f6f901e4127817a1fff29dd61c0d2dc5a793ae218aa2e37c530c33900",
+  "notes": "## v1.0.10\n\n- **Motor Protection lab**: thermal overload plus phase failure and sequence relay on a DOL starter, with guided fault injection."
 }
