@@ -1,6 +1,6 @@
 {
-  "version": "1.7.1",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.7.1/OSP-Cloud-v1.7.1.apk",
-  "sha256": "c23197ab33dfc013f501b52d625e56b58d9a53e7506080dc4d9f2a21383eac5c",
-  "notes": "### Fixed\n- Videos without a Telegram preview now get a thumbnail, without downloading the whole video.\n\n### Changed\n- The Day / Month / Year choice for Home moved to Settings → Appearance.\n- Trash moved to the Files tab and shows previews."
+  "version": "1.8.0",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.8.0/OSP-Cloud-v1.8.0.apk",
+  "sha256": "b1a57d34a7335da60554f9f83085362e6739711b1c4397a0e8aefab9dc9f2adf",
+  "notes": "### Added\n- On/off switch in Settings → Sharing: pause copying without removing the second account."
 }
