@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.6.0/OSP-Cloud-v1.6.0.apk",
-  "sha256": "ee4a2ce3e0a6656a299a7b4d252a348e50b8024e5ba71a5fef8cb194a4b2fa4f",
-  "notes": "### Added\n- “Share → OSP Cloud” from other apps, with a confirmation before uploading.\n- A progress notification keeps uploads you start running after you leave the app.\n- Trash: deleted files can be restored for 30 days.\n- Select several files in the Files tab to delete, download, favorite or put them in a folder.\n- Videos play while they download.\n- Favorites (kept on this phone).\n\n### Changed\n- Settings is now a list of categories; each opens its own page.\n- The version is shown without the build number."
+  "version": "1.7.0",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-cloud-v1.7.0/OSP-Cloud-v1.7.0.apk",
+  "sha256": "b617c5d6be57797c97ba3ed297bb58b325d645a665cb69c1c67b3142a99d9953",
+  "notes": "### Added\n- Home can group photos and videos by day, month or year.\n- Files → “On phone only”: see photos and videos that are not in the cloud and upload the ones you choose."
 }
