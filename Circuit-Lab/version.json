@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.11/ElectroSim-Lab-1.0.11.apk",
-  "sha256": "85049a58d878e8b508c096d2c7de0dc9dab49d4659682665c662048b6518da3f",
-  "notes": "## v1.0.11\n\n- **Solar PV Lab**: PV array I-V and P-V curves (irradiance, temperature, shading) and an off-grid PV, battery and inverter sizing tool with a 24 h chart."
+  "version": "1.0.12",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.12/ElectroSim-Lab-1.0.12.apk",
+  "sha256": "5b63e20288e382205893df623dc67fc99986779731ae80c4523291842ee367c5",
+  "notes": "## v1.0.12\n\n- **Home electricity bill calculator** (বিদ্যুৎ বিল): appliances or meter units to slab-wise bill with demand charge and VAT. Editable tariff."
 }
