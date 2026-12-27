@@ -1,5 +1,5 @@
 {
-  "version": "1.0.30",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/ospkeep-v1.0.30/osp-keep.apk",
-  "notes": "নতুন: Google Drive ব্যাকআপ — প্রোফাইল/সেটিংসে Google দিয়ে Connect করে ডাটা এনক্রিপ্ট করে নিজের Drive এ ব্যাকআপ ও রিস্টোর করা যায়, চাইলে অটো ব্যাকআপও। (Google সেটআপ সম্পন্ন হলে চালু হবে।)"
+  "version": "1.0.31",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/ospkeep-v1.0.31/osp-keep.apk",
+  "notes": "Google Drive ব্যাকআপ চালু করা হয়েছে: প্রোফাইল/সেটিংসে Google দিয়ে Connect করে এনক্রিপ্টেড ব্যাকআপ ও রিস্টোর করা যায়, চাইলে অটো ব্যাকআপও।"
 }
