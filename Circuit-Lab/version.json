@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.2/ElectroSim-Lab-1.0.2.apk",
-  "sha256": "d0d94b15df1123187ce5f34a3e7054fa7dd034df9093cfbc904b281a2ed36a39",
-  "notes": "- New Settings page (gear icon on Home, in the top bar, and in the phone menu): Day or Night theme, sound, grid options, Home screen on start, clear lab progress.\n- Version checker: see if a new version is out, then download and install it from inside the app.\n- Developer and contact information."
+  "version": "1.0.3",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.3/ElectroSim-Lab-1.0.3.apk",
+  "sha256": "896a27e01c4c0bcda6d08279a31f61b1689c097c37f150347e724462c67bac6b",
+  "notes": "## v1.0.3\n\n- **Transformer Test Lab**: open-circuit test, short-circuit test, load test with regulation and efficiency curve, three transformer presets.\n- **Conveyor Automation lab**: PLC box-counting line with proximity sensor, batch counter, run-on timer and reset (guided lab in the PLC category)."
 }
