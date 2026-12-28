@@ -1,6 +1,6 @@
 {
-  "version": "1.0.12",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.12/ElectroSim-Lab-1.0.12.apk",
-  "sha256": "5b63e20288e382205893df623dc67fc99986779731ae80c4523291842ee367c5",
-  "notes": "## v1.0.12\n\n- **Home electricity bill calculator** (বিদ্যুৎ বিল): appliances or meter units to slab-wise bill with demand charge and VAT. Editable tariff."
+  "version": "1.0.13",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/circuit-lab-v1.0.13/ElectroSim-Lab-1.0.13.apk",
+  "sha256": "260a1f0a9d9182a85ee6438c98edb952b8f502b0abebf891bc8d77d6868c93f8",
+  "notes": "## v1.0.13\n\n- **Learning Center** with three modes: Diploma Engineering, BSc in EEE and Professional Practice, each with its own learning path (tick steps as you finish).\n- **9 virtual practical experiments**: objective, apparatus, theory, procedure, observation table with automatic calculation, result and precautions.\n- **Lab report PDF**: one tap makes an A4 report with your table and result.\n- **Viva questions and answers** (45), **MCQ practice** (47 questions, 8 topics), **Formula library** (60+), **My notes** and **My progress** tracker."
 }
