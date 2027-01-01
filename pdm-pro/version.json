@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/pdm-pro-v1.0.2/PDMPro-1.0.2-windows-x64-portable.zip",
-  "sha256": "b5400c8ddd3915aa312c01b79992df91169c2fc801063147546684fce007f028",
-  "notes": "- Added Privacy Policy and Terms of Use links to the About window."
+  "version": "2.0.0",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/pdm-pro-v2.0.0/PDMPro-2.0.0-windows-x64-portable.zip",
+  "sha256": "e9d0adfe05401529a50a75c2370127b07ab9dab4e14366ba13ed120584f0079d",
+  "notes": "- New \"Glass\" theme: a translucent, frosted look alongside System/Dark/AMOLED/Light.\n- Torrent rows show a live health color by peer count.\n- Playlist downloads skip private/deleted/unavailable videos automatically.\n- Convert videos to 3GP, and save a video's thumbnail as its own image file.\n- Windows taskbar shows live download progress on the app's icon.\n- Silent Mode: suppress pop-up notifications on completion/failure.\n- Settings -> Proxy: a \"Test\" button, and a bypass list for specific sites.\n- Paste several links at once (not just one) to queue them all together.\n- FTP links now open in PDM Pro, the same way magnet links already did.\n- Automatic retry for a failed download after a dropped connection or a rate limit, with a growing wait between tries (Settings -> Network).\n- Split archives saved as numbered parts (name.zip.001, name.7z.002, ...), not just RAR's own multi-volume sets, are now reassembled and extracted automatically.\n- YouTube downloads now embed Bengali subtitles by default (including YouTube's own auto-translated captions when the video has none of its own), alongside the original audio and thumbnail.\n- The download dialog's \"Sound language\" field and a new \"Subtitles\" field become real pick lists of a YouTube video's own available dub and subtitle languages, when it has more than one.\n- Various small fixes, including a color-rendering issue in the Glass theme."
 }
