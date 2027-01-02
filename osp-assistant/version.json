@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-assistant-v1.0.1/OSP-Assistant-1.0.1.apk",
-  "sha256": "40a94f19ae55dd20dc67f43d2a8b758ac3e451011fa280d6e93bad1a322c5f6d",
-  "notes": "- Releases build the APK only\n"
+  "version": "1.1.0",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-assistant-v1.1.0/OSP-Assistant-1.1.0.apk",
+  "sha256": "4ae83335947a6b4cf2e75d554659e2ed25891f9be63509091a263bcac3349ace",
+  "notes": "- AI employees can research the web before they write, and list the links they used (turn on in Settings with a Tavily key).\n- Phone notifications: approvals and other news reach the Android app while it is closed (needs your Firebase project).\n\n"
 }
