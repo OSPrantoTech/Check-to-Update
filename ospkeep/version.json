@@ -1,5 +1,5 @@
 {
-  "version": "1.0.36",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/ospkeep-v1.0.36/osp-keep.apk",
-  "notes": "Settings এখন ক্যাটাগরি ধরে ভাঁজ করা (নিরাপত্তা / ব্যাকআপ ও ডাটা / বিপজ্জনক অংশ) — চাপলে খুলে সব অপশন দেখা যায়। Google Drive এ Disconnect করে আবার Connect করলেও শেষ ব্যাকআপের সময় ও Drive এ নেওয়া সাইজ (KB/MB) দেখায়।"
+  "version": "1.0.37",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/ospkeep-v1.0.37/osp-keep.apk",
+  "notes": "Google Drive ব্যাকআপ: অ্যাপ খুললে বারবার সাইন-ইন পপআপ আসা বন্ধ (অটো ব্যাকআপ এখন চুপচাপ চলে)। নতুন ব্যাকআপে শুধু নতুন/বদলানো ডাটা আপলোড হয় (MB কম যায়) এবং আগের ব্যাকআপের সাথে নিজে মার্জ হয়। রিস্টোর এখন মার্জ করে, কিছু মুছে ফেলে না।"
 }
