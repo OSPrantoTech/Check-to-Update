@@ -2,10 +2,10 @@
 
 The OSPranto Tech Zone AI Virtual Office app. Private use: sign-in is needed.
 
-- **Android 1.2.0:** [OSP-Assistant-1.2.0.apk](https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-assistant-v1.2.0/OSP-Assistant-1.2.0.apk)
+- **Android 1.3.0:** [OSP-Assistant-1.3.0.apk](https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-assistant-v1.3.0/OSP-Assistant-1.3.0.apk)
 
-## What's new in 1.2.0
-- You can connect a Groq account in AI Accounts and give its models to employees.
+## What's new in 1.3.0
+- Voice assistant: your AI Manager greets you, tells you what is new, and takes tasks and decisions by voice (needs a connected Gemini account).
 
 
 ---
