@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-assistant-v1.1.0/OSP-Assistant-1.1.0.apk",
-  "sha256": "4ae83335947a6b4cf2e75d554659e2ed25891f9be63509091a263bcac3349ace",
-  "notes": "- AI employees can research the web before they write, and list the links they used (turn on in Settings with a Tavily key).\n- Phone notifications: approvals and other news reach the Android app while it is closed (needs your Firebase project).\n\n"
+  "version": "1.2.0",
+  "url": "https://github.com/OSPrantoTech/Check-to-Update/releases/download/osp-assistant-v1.2.0/OSP-Assistant-1.2.0.apk",
+  "sha256": "d39a9e31bfc01cd17d714258e17d8686bb3389afebed6b0af0595ea50b82c937",
+  "notes": "- You can connect a Groq account in AI Accounts and give its models to employees.\n\n"
 }
